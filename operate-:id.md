@@ -34,12 +34,12 @@ Returning data:
                         "position": "bottom",
                         "direction": "straight"
                     }
-                ]
+                ],
                 "delay": 25
             }
         ],
-        refCIns: "Database UUID of intersection it's using",
-        refCompare: "Database UUID of the compare result it's related to"
+        "refCIns": "Database UUID of intersection it's using",
+        "refCompare": "Database UUID of the compare result it's related to"
     }
 }
 ```
